@@ -92,9 +92,11 @@ Welcome to the Neo-Zen wiki!
   - `neo-style-tabs-pinned-disabled`  
   - `neo-style-tabs-newtab-button-disabled`  
   - `neo-style-tabs-normals-disabled`  
-  - `neo-style-tabs-containers-disabled`  
-- **Disable container styling for essentials**
-   `neo-style-tabs-containers-essentials-disabled`
+  - `neo-style-tabs-containers-disabled`
+- **Disable containers styling for essential tabs.**  
+  `neo-style-tabs-containers-essentials-disabled`
+
+
 
 ### **Overflow Indicators**  
 - **Disable styling for overflow indicators.**  
