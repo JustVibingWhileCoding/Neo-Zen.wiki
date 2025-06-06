@@ -29,6 +29,22 @@ Welcome to the Neo-Zen wiki!
 - **Disable styling and scrolling behavior** for expanded tab groups.  
   `neo-features-better-tab-groups-disabled`  
 
+### **Better Findbar**
+- **Disable feature**
+  `neo-features-better-findbar-disabled`
+- **Enable show on hover**
+  `neo-features-better-findbar-hover-enabled`
+
+### **Better SplitGroups**
+
+### **Better Sidebar**
+
+### **Better URL-Bar**
+
+### **Better Navigation-Bar**
+
+
+
 ---
 
 ## **🎨 Theme & UI Customization**  
@@ -81,6 +97,10 @@ Welcome to the Neo-Zen wiki!
 ### **Overflow Indicators**  
 - **Disable styling for overflow indicators.**  
   `neo-style-tabs-overflow-indicators-disabled`  
+
+### **Findbar**
+- **Disable Findbar styling**
+  `neo-style-findbar-disabled`
 
 ### **URL Bar**  
 - **Disable URL bar styling.**  
