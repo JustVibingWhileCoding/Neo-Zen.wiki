@@ -93,7 +93,7 @@ Welcome to the Neo-Zen wiki!
   - `neo-style-tabs-newtab-button-disabled`  
   - `neo-style-tabs-normals-disabled`  
   - `neo-style-tabs-containers-disabled`
-- **Disable containers styling for essential tabs.**  
+- **Hide containers indicator for essential tabs.**  
   `neo-style-tabs-containers-essentials-disabled`
 
 
