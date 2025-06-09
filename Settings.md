@@ -30,9 +30,9 @@ Welcome to the Neo-Zen wiki!
   `neo-features-better-tab-groups-disabled`  
 
 ### **Better Findbar**
-- **Disable feature** 
+- **Disable feature**  
   `neo-features-better-findbar-disabled`
-- **Enable show on hover** 
+- **Enable show on hover**   
   `neo-features-better-findbar-hover-enabled`
 
 ### **Better SplitGroups**
