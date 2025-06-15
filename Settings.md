@@ -103,7 +103,7 @@ Welcome to the Neo-Zen wiki!
   `neo-style-tabs-overflow-indicators-disabled`  
 
 ### **Findbar**
-- **Disable Findbar styling**
+- **Disable Findbar styling**  
   `neo-style-findbar-disabled`
 
 ### **URL Bar**  
