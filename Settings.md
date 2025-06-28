@@ -18,7 +18,7 @@ A customizable suite of features and UI enhancements for browser theming, intera
 - **Keep the bottom section expanded** with scrollable behavior — allows up to two extra rows before scrolling is required.  
   `neo-features-bottom-keep-expanded`
 - **Move the bottom section to the bottom** (default is top).  
-  `neo-bottom-button-at-bottom`
+  `neo-bottom-at-bottom`
 
 ---
 
