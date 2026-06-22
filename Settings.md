@@ -1,4 +1,4 @@
-# 🧩 Neo Zen Settings
+# 🧩 Neo Zen Settings [The options here won't work with the latest release]
 
 A customizable suite of features and UI enhancements for browser theming, interaction, and workflow optimization.
 
